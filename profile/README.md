@@ -20,6 +20,7 @@ Super Idol Hub 是一个由粉丝发起的开源创作组织，专注于制作�
 
 - [小曦薇](https://github.com/super-idol-hub/xiaoxiwei)：田曦薇粉丝向 Windows 互动角色，提供写实动画、多套造型与完整互动。
 - [小泰妍](https://github.com/super-idol-hub/xiaotaiyan)：金泰妍粉丝向 Windows 互动角色；一个 EXE 内置 Weekend 与 INVU 两套可切换造型。
+- [小鹿晗](https://github.com/super-idol-hub/xiaoluhan)：鹿晗粉丝向 Windows 互动角色；一个 EXE 内置黑色西装与白色礼服两套可切换造型。
 - [偶像 Windows 互动角色开发规范](https://github.com/super-idol-hub/idol-windows-character-guides)：覆盖女性与男性偶像项目的制作契约、QA 和发布标准。
 
 ## Windows 互动角色统一标准

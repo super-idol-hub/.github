@@ -16,7 +16,16 @@
 ## 当前项目
 
 - [小曦薇](https://github.com/super-idol-hub/xiaoxiwei)：田曦薇粉丝向 Windows 桌面互动角色。
-- [偶像 Windows 角色开发规范](https://github.com/super-idol-hub/idol-windows-character-guides)：女性版与男性版完整制作流程，为后续角色提供可复用模板。
+- [小泰妍](https://github.com/super-idol-hub/xiaotaiyan)：金泰妍粉丝向 Windows 桌面互动角色；一个 EXE 内置 Weekend 与 INVU 两套可切换皮肤。
+- [偶像 Windows 角色开发规范](https://github.com/super-idol-hub/idol-windows-character-guides)：女性版与男性版完整制作流程，为后续角色提供可复用、可验证的统一标准。
+
+## Windows 角色统一体验
+
+- **一个角色，一个 EXE**：同一项目的全部官方皮肤必须编译进同一个 EXE，通过右键“皮肤”菜单切换，不让用户管理多个 EXE 或官方 `skins` 文件夹。
+- **开机自启可控制**：右键菜单提供“开机自启”，只作用于当前 Windows 用户；用户可以随时开启或关闭。
+- **完整互动不缩水**：保留拖拽反应、双击挥手、视线跟随、随机待机、手机、睡眠、换肤、托盘与缩放。
+- **发布前必须验证**：帧数、运动网格、跨皮肤换装、干净 Windows 启动、哈希和隐私扫描全部通过后才发布。
+- **源码与成品分离**：源码和文档进入仓库，EXE 与完整 ZIP 通过 GitHub Releases 免费提供。
 
 ## 我们坚持
 
